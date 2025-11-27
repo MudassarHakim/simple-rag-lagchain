@@ -1,0 +1,17 @@
+# Environment variables
+.env
+.venv/
+env/
+venv/
+
+# Vector Stores
+chroma_db/
+faiss_index/
+
+# System files
+.DS_Store
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
